@@ -1,0 +1,18 @@
+Nume proiect: mvc-test
+
+Componente MVC identificate:
+- Model: app/Models (gestionează datele)
+- View: resources/views (afișează interfața)
+- Controller: app/Http/Controllers (logica aplicației)
+- Rute: routes/web.php (legătura URL–Controller)
+
+Comanda utilizată pentru a crea controllerul:
+php artisan make:controller TestMvcController
+
+Conexiune bază de date folosită (XAMPP):
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=mvc_test
+DB_USERNAME=root
+DB_PASSWORD=
